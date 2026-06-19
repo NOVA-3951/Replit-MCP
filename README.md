@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/nova-3951-replit-mcp-badge.png)](https://mseep.ai/app/nova-3951-replit-mcp)
+
 # Replit MCP Server
 
 An MCP (Model Context Protocol) server that enables AI assistants to interact with Replit workspaces directly, without needing an agentic browser or constant user intervention.
